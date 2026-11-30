@@ -1,0 +1,7 @@
+Nov 28 14:10:01 ubuntu-srv sshd[2011]: Failed password for invalid user admin from 203.0.113.45 port 51201 ssh2
+Nov 28 14:10:03 ubuntu-srv sshd[2012]: Failed password for invalid user admin from 203.0.113.45 port 51202 ssh2
+Nov 28 14:10:05 ubuntu-srv sshd[2013]: Failed password for root from 203.0.113.45 port 51203 ssh2
+Nov 28 14:10:07 ubuntu-srv sshd[2014]: Failed password for root from 203.0.113.45 port 51204 ssh2
+Nov 28 14:10:09 ubuntu-srv sshd[2015]: Failed password for deploy from 203.0.113.45 port 51205 ssh2
+Nov 28 14:10:14 ubuntu-srv sshd[2016]: Accepted password for deploy from 203.0.113.45 port 51206 ssh2
+Nov 28 14:15:22 ubuntu-srv sshd[2040]: Accepted publickey for spandan from 192.168.56.10 port 49152 ssh2

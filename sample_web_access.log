@@ -1,0 +1,3 @@
+192.168.56.10 - - [28/Nov/2026:14:11:00 +0530] "GET /index.html HTTP/1.1" 200 1024
+198.51.100.88 - - [28/Nov/2026:14:12:04 +0530] "GET /products?id=1%20UNION%20SELECT%20username,password%20FROM%20users HTTP/1.1" 403 512
+198.51.100.88 - - [28/Nov/2026:14:12:09 +0530] "GET /download?file=../../../../etc/passwd HTTP/1.1" 400 298

